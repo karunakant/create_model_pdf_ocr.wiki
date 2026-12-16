@@ -1,5 +1,4 @@
 A unified, production-ready framework to extract technical literature, mine chemical structures and spectra, generate domain-expert Q&A datasets with **canonical SMILES codes** and **diagram image replies** using **strictly local LLMs** (LM Studio), and fine-tune Gemma models using **LoRA / QLoRA** into standalone, deployable models.
-[Detailed Documentation can be found here](https://github.com/karunakant/create_model_pdf_ocr/wiki/End%E2%80%90to%E2%80%90End-Fine%E2%80%90Tuning-Platform:-Technical-Architecture-&-Engineering-Guide)
 ---
 
 ## 🏗️ End-to-End Architecture
@@ -53,6 +52,10 @@ A unified, production-ready framework to extract technical literature, mine chem
  └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+[Detailed Documentation](https://github.com/karunakant/create_model_pdf_ocr/wiki/End%E2%80%90to%E2%80%90End-Fine%E2%80%90Tuning-Platform:-Technical-Architecture-&-Engineering-Guide)
+[Implementation Plan](https://github.com/karunakant/create_model_pdf_ocr/wiki/Implementation-Plan-%E2%80%90-Specialized-Chemistry-Gemma-Fine%E2%80%90Tuning-Project)
+[User Guide](https://github.com/karunakant/create_model_pdf_ocr/wiki/End%E2%80%90to%E2%80%90End-Fine%E2%80%90Tuning-Platform:-Technical-Architecture-&-Engineering-Guide)
+[Implementation Plan is this](https://github.com/karunakant/create_model_pdf_ocr/wiki/Implementation-Plan-%E2%80%90-Specialized-Chemistry-Gemma-Fine%E2%80%90Tuning-Project)
 ---
 
 ## 📂 Unified Repository Layout
