@@ -2,7 +2,7 @@ A unified, production-ready framework to extract technical literature, mine chem
 ##### [Detailed Documentation](https://github.com/karunakant/create_model_pdf_ocr/wiki/End%E2%80%90to%E2%80%90End-Fine%E2%80%90Tuning-Platform:-Technical-Architecture-&-Engineering-Guide)
 ##### [Implementation Plan](https://github.com/karunakant/create_model_pdf_ocr/wiki/Implementation-Plan-%E2%80%90-Specialized-Chemistry-Gemma-Fine%E2%80%90Tuning-Project)
 ##### [User Guide](https://github.com/karunakant/create_model_pdf_ocr/wiki/User-Guide)
-##### [Implementation Plan is this](https://github.com/karunakant/create_model_pdf_ocr/wiki/Implementation-Plan-%E2%80%90-Specialized-Chemistry-Gemma-Fine%E2%80%90Tuning-Project)
+##### [Implementation Plan is this](https://github.com/karunakant/create_model_pdf_ocr/wiki/Walk-Through)
 ---
 
 ## 🏗️ End-to-End Architecture
