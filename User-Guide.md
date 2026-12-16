@@ -1,3 +1,5 @@
+# PDF-to-LoRA Fine-Tuning Pipeline: Comprehensive User Guide
+
 An automated, local-first pipeline designed to process **large-scale technical literature** (80–90 textbooks and papers, ~500 pages each, ~45,000 pages total), extract digital text and scanned pages via hardware-accelerated OCR, crop chemical diagrams and spectra, generate high-quality Chemistry Q&A pairs (at least 20 questions per page) with **canonical SMILES codes** and **diagram image replies** using **LM Studio**, build training datasets, and fine-tune a specialized language model using LoRA/QLoRA.
 
 ---
