@@ -1,5 +1,4 @@
 A unified, production-ready framework to extract technical literature, mine chemical structures and spectra, generate domain-expert Q&A datasets with **canonical SMILES codes** and **diagram image replies** using **strictly local LLMs** (LM Studio), and fine-tune Gemma models using **LoRA / QLoRA** into standalone, deployable models.
-
 ---
 
 ## 🏗️ End-to-End Architecture
